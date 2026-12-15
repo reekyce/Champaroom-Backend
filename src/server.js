@@ -1,9 +1,9 @@
-import dotenv from "detenv"
-detenv.config();
+import dotenv from "dotenv";
+dotenv.config();
 
 import app from "./app.js";
 
-const POST = precess.env.PORT || 5000;
+const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
     console.log(`Backend running at http://localhost:${PORT}`);
